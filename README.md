@@ -43,3 +43,11 @@ The project focuses on **API integration, modular architecture, state handling, 
 No frameworks. No libraries for state management. Pure JS.
 
 ---
+## Home View
+
+<img width="1916" height="1075" alt="Screenshot 2026-01-05 at 14 48 44" src="https://github.com/user-attachments/assets/1986fdf2-6592-46f1-86fc-8416696aecf7" />
+
+## Categories View
+
+<img width="1920" height="1071" alt="Screenshot 2026-01-05 at 14 49 07" src="https://github.com/user-attachments/assets/1be81c27-97b9-4521-ba94-b7db30e34fd5" />
+
