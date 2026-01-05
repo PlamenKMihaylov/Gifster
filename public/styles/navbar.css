@@ -1,0 +1,128 @@
+.header {
+  background: #faf9fb;
+  padding: 16px 0;
+}
+
+.header-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 20px;
+
+  border-radius: 12px;
+}
+
+
+/* LOGO */
+.logo a {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0;
+  background: linear-gradient(90deg, #7a5cff, #ff8edf);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* NAV */
+.header nav {
+  display: flex;
+  justify-content: center; 
+  gap: 22px;
+}
+
+.header nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 12px;
+  transition: 0.2s background;
+}
+
+.header nav > a.active,
+.header nav > .nav-dropdown > a.active {
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  background-color: hsl(0, 0%, 93%);
+}
+
+.header nav a:hover {
+  background: #ebe9ef;
+}
+
+.nav-dropdown {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.dropdown-menu, #categories-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+
+  min-width: 160px;
+  padding: 8px 0;
+
+  background: #262626;
+  border-radius: 8px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+
+  display: flex;
+  flex-direction: column;
+
+  opacity: 0;
+  transform: translateY(8px);
+  pointer-events: none;
+
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 100;
+}
+
+#categories-dropdown-menu {
+  background: linear-gradient(135deg, #7a5cff, #ff8edf);
+  min-width: 600px;
+  max-width: 800px;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.nav-dropdown:hover .dropdown-menu, .nav-dropdown:hover #categories-dropdown-menu {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.dropdown-menu .nav-link,
+#categories-dropdown-menu .nav-link {
+  padding: 10px 16px;
+  white-space: nowrap;
+  color: white;
+}
+
+#categories-dropdown-menu .nav-link {
+  text-align: center;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  transition: all 0.2s ease;
+}
+
+.dropdown-menu .nav-link:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+#categories-dropdown-menu .nav-link:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+

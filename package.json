@@ -1,0 +1,27 @@
+{
+  "name": "gifster",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint public/src/**/*.js",
+    "lint:fix": "eslint public/src/**/*.js --fix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PlamenKMihaylov/Gifster.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/PlamenKMihaylov/Gifster/issues"
+  },
+  "homepage": "https://github.com/PlamenKMihaylov/Gifster",
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "eslint": "^9.39.2"
+  }
+}

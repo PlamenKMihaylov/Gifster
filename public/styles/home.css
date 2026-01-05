@@ -1,0 +1,157 @@
+#hero-banner {
+  min-height: 30vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    radial-gradient(circle at top left, #f3d9ff 0%, transparent 60%),
+    radial-gradient(circle at bottom right, #ffd6e8 0%, transparent 60%),
+    linear-gradient(135deg, #f8e7ff, #ffe6f0);
+
+  padding: 80px 20px;
+}
+
+.hero-inner {
+  width: 100%;
+  max-width: 720px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+  gap: 20px;
+}
+
+#hero-banner h1 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  margin: 0;
+}
+
+#hero-banner h1 span {
+  color: #a855f7;
+}
+
+.eyebrow {
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.subtitle {
+  max-width: 520px;
+  font-size: 1.05rem;
+  opacity: 0.85;
+}
+
+.search-container {
+  width: 100%;
+  max-width: 570px;
+  height: 56px;
+
+  display: flex;
+  align-items: center;
+  position: relative;
+
+  background: #faf5ff;
+  border-radius: 9999px;
+
+  padding: 8px;
+  box-shadow:
+    0 12px 30px rgba(168, 85, 247, 0.25);
+}
+
+.search-container input {
+  flex: 1;
+
+  height: 100%;
+  padding: 0 24px;
+
+  border: none;
+  outline: none;
+  background: transparent;
+
+  font-size: 1.2rem;
+  color: #4c1d95;
+}
+
+.search-container input::placeholder {
+  color: #6b5f8a;
+}
+
+.search-container button {
+  height: 100%;
+  padding: 0 32px;
+
+  border: none;
+  border-radius: 9999px;
+
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+  color: white;
+
+  font-size: 1.1rem;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.trending-gifs {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1400px;
+}
+
+.search-results {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1400px;
+}
+
+
+.autocomplete {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #faf9fb;
+  border-radius: 8px;
+  margin-top: 6px;
+  list-style: none;
+  padding: 0px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.4);
+  z-index: 100;
+}
+
+.autocomplete li {
+  padding: 10px 14px;
+  cursor: pointer;
+  color: #222;
+}
+
+.autocomplete li:hover,
+.autocomplete li.active {
+  background: #e8e8e8;
+}
+
+#load-more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.load-more {
+  border-radius: 25px;
+  font-size: 18px;
+  padding: 12px 24px;
+  margin: 10px 0px 40px;
+  cursor: pointer;
+}
+
+.load-more:hover {
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+  color: white;
+  box-shadow:
+    0px 12px 30px rgba(168, 85, 247, 0.25);
+}

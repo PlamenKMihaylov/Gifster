@@ -1,0 +1,28 @@
+/* RIGHT SIDE - NAVBAR SEARCH INPUT CSS*/
+.header-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.nav-search {
+  width: 250px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  background: white;
+  outline: none;
+}
+
+.nav-search:focus {
+  border-color: #999;
+}
+
+.nav-search-results h2 {
+  margin-bottom: 16px;
+  font-size: 1.4rem;
+}
+
+.nav-search-results span {
+  color: #7a5cff;
+  font-weight: 600;
+}

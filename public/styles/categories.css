@@ -1,0 +1,113 @@
+#categories-container {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+    min-height: calc(100vh - 80px);
+}
+
+.categories-list {
+    width: 250px;
+    min-width: 250px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    max-height: calc(100vh - 140px);
+    overflow-y: auto;
+    position: sticky;
+    top: 1rem;
+}
+
+.categories-list h2 {
+    margin: 0 0 1.5rem 0;
+    font-size: 1.5rem;
+    color: #333;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.category-item {
+    margin-bottom: 0.5rem;
+}
+
+.category-name {
+    display: block;
+    padding: 0.75rem 1rem;
+    color: #333;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.category-name:hover {
+    background: #e9ecef;
+    color: #6c5ce7;
+    transform: translateX(4px);
+}
+
+.category-name:active {
+    background: #dee2e6;
+}
+
+/* Results container */
+.categories-results {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Results section */
+.categories-results .search-results {
+    margin-bottom: 1.5rem;
+}
+
+.categories-results .search-results h2 {
+    margin: 0 0 1.5rem 0;
+}
+
+.categories-results .search-results h2 span {
+    color: #6c5ce7;
+    font-weight: 600;
+}
+#categories-container .search-results h2 span {
+    color: #6c5ce7;
+    font-weight: 600;
+}
+
+/* Scrollbar styling for categories list */
+.categories-list::-webkit-scrollbar {
+    width: 8px;
+}
+
+.categories-list::-webkit-scrollbar-track {
+    background: #e9ecef;
+    border-radius: 4px;
+}
+
+.categories-list::-webkit-scrollbar-thumb {
+    background: #6c5ce7;
+    border-radius: 4px;
+}
+
+.categories-list::-webkit-scrollbar-thumb:hover {
+    background: #5f4fd1;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    #categories-container {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .categories-list {
+        width: 100%;
+        position: static;
+        max-height: 300px;
+    }
+
+    .categories-results {
+        margin-top: 1rem;
+    }
+}
